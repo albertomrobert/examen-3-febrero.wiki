@@ -81,9 +81,9 @@ Cada uno tiene sus propias clases e identidades, que emplearemos según el caso 
 
 
 # Bitnami
-Los formul
+Es un instalador de aplicaciones de todo tipo, al que se van uniendo diferentes desarrolladores de estas, simplificando el proceso. Puede instalar CMS también, como Joomla y Wordpress entre muchos otros, compatibles con Lamp, (php, apache...) Main, etc. El programa nos facilita mucho la tarea con el control de paquetes desde terminal.
 
-
+[Página de bitnami.](http://bitnami.org/)
 
 
  
