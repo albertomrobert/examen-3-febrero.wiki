@@ -3,7 +3,7 @@
 
 ## HTML, CSS y JS
 
-### HTML
+#### HTML
 Es un lenguaje de programación, basado en marcas empleado como base en las páginas web. El Html como lenguaje en sí sería el esqueleto de cualquier web, ya sea estática o dinámica. Su texto se basa en etiquetas o tags (en inglés), incluidas dentro de los símbolos <>. Los documentos Html se construyen a partir de 3 etiquetas "mayores" que conforman la estructura base, y las menores, para diversos usos. Los documentos se guardarán como .html.
 
 La primera es el <HEAD> donde se introducen los códigos correspondientes al idioma y caracteres (UTF-8, 16 etc) y los recursos como frameworks y hojas de estilo, ya sean internas o externas. Es el "cerebro" del documento. La segunda es el < BODY > donde ira nuestra estructura central, el fondo, las celdas, columnas, menús, etc. La tercera y no menos importante es la propia < HTML > que abre y cierra documento, posteriormente a ella o en ella, al final de este, se suelen situar las referencias al Javascript. Actualmente se emplea la versión 5 de este lenguaje de programación.
