@@ -1,9 +1,6 @@
+# HTML, CSS y JS
 
-# DEFINICIONES
-
-## HTML, CSS y JS
-
-#### HTML
+### HTML
 Es un lenguaje de programación, basado en marcas empleado como base en las páginas web. El Html como lenguaje en sí sería el esqueleto de cualquier web, ya sea estática o dinámica. Su texto se basa en etiquetas o tags (en inglés), incluidas dentro de los símbolos <>. Los documentos Html se construyen a partir de 3 etiquetas "mayores" que conforman la estructura base, y las menores, para diversos usos. Los documentos se guardarán como .html.
 
 La primera es el <HEAD> donde se introducen los códigos correspondientes al idioma y caracteres (UTF-8, 16 etc) y los recursos como frameworks y hojas de estilo, ya sean internas o externas. Es el "cerebro" del documento. La segunda es el < BODY > donde ira nuestra estructura central, el fondo, las celdas, columnas, menús, etc. La tercera y no menos importante es la propia < HTML > que abre y cierra documento, posteriormente a ella o en ella, al final de este, se suelen situar las referencias al Javascript. Actualmente se emplea la versión 5 de este lenguaje de programación.
@@ -20,7 +17,7 @@ body {
 
 Como vemos se emplean { } para abrir y cerrar las propiedades de una una etiqueta normal, ".class" o "#id". Los documentos se guardarán como .css. Puede aplicarse de 3 formas, en linea (añadido a una etiqueta que queramos que afecte), en documento con < STYLE > o en hoja externa, linkeando desde el Head.
 
-## JS
+### JS
 
 Lenguaje Javascript, llamado así por ciertas similitudes en la sintaxis con Java, es otro lenguaje de programación empleado para realizar efectos y llamadas a un documento HTML, por ejemplo, el uso de formularios, botones, e incluso, entornos de tipo gráfico con movimientos. Es como un mini-programa, adherido a la web que le da nuevas capacidades, gracias a las variables y a las funciones.
 
@@ -29,7 +26,7 @@ Con este se pueden crear calculadoras, juegos, y demás. A diferencia del Java, 
 
 
 
-## Servidor y cliente
+# Servidor y cliente
 
 ### Servidor
 Se encarga del mando de una red, es donde se guarda la información y los documentos, este debe permanecer conectado en todo momento para que el cliente pueda acceder a el, sería el "armario" donde se guarda todo. Consideramos un servidor los FTP, Web, Nubes...
