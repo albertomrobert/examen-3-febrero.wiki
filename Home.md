@@ -20,6 +20,10 @@ body {
 
 Como vemos se emplean { } para abrir y cerrar las propiedades de una una etiqueta normal, ".class" o "#id". Los documentos se guardarán como .css. Puede aplicarse de 3 formas, en linea (añadido a una etiqueta que queramos que afecte), en documento con < STYLE > o en hoja externa, linkeando desde el Head.
 
+## JS
+
+Lenguaje Javascript, llamado así por ciertas similitudes en la sintaxis con Java, es otro lenguaje de programación empleado para realizar efectos y llamadas a un documento HTML, por ejemplo, el uso de formularios, botones, e incluso, entornos de tipo gráfico con movimientos. Es como un mini-programa, adherido a la web que le da nuevas capacidades.
+
 
 
 
