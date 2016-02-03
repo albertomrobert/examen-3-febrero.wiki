@@ -4,9 +4,29 @@
 ## HTML, CSS y JS
 
 ### HTML
-Es un lenguaje de programación, basado en marcas empleado como base en las páginas web. Su texto se basa en etiquetas, los documentos se basan en 3 etiquetas que conforman la estructura base, la primera es el **<HEAD>** donde se introducen los códigos correspondientes al idioma y caracteres (Utf-8, 16 etc) y los recursos como frameworks y hojas de estilo, ya sean internas o externas. Es el "cerebro" del documento.
+Es un lenguaje de programación, basado en marcas empleado como base en las páginas web. El Html como lenguaje en sí sería el esqueleto de cualquier web, ya sea estática o dinámica. Su texto se basa en etiquetas o tags (en inglés), incluidas dentro de los símbolos <>. Los documentos Html se construyen a partir de 3 etiquetas "mayores" que conforman la estructura base, y las menores, para diversos usos.
 
-La segunda es el **<BODY>** donde ira nuestra estructura central, el fondo, las celdas, y demás, 
+La primera es el <HEAD> donde se introducen los códigos correspondientes al idioma y caracteres (UTF-8, 16 etc) y los recursos como frameworks y hojas de estilo, ya sean internas o externas. Es el "cerebro" del documento. La segunda es el <BODY> donde ira nuestra estructura central, el fondo, las celdas, columnas, menús, etc. La tercera y no menos importante es la propia <HTML> que abre y cierra documento, posteriormente a ella o en ella, al final de este, se suelen situar las referencias al Javascript. Actualmente se emplea la versión 5 de este lenguaje de programación.
+
+Las menores las podemos dividir entre las mas fundamentales, como <DIV> que son los frames que se añaden a la web, y sencillas como <p>(párrafo) <b>(negrita) <h1,2,3,4....>(titulares) etc.
+
+### CSS
+Cascading Style Sheets, se encarga del entorno gráfico y dota de una estructura mas propia al documento Html o Xml, dotándole de nuevos atributos. Podríamos decir que el CSS es una hoja u hojas de estilo con valores que cambian desde el fondo de la página, adherir imágenes, patrones, estilos para textos y divs, etc su alineamiento, justificación, bordes redondeados... La estructura de un CSS podría ser así (ejemplo de una web de fondo amarillo con fuente de 12 píxeles).
+
+body {
+    background-color: yellow;
+    font-size: 12px;
+}
+
+Como vemos se emplean { } para abrir y cerrar las propiedades de una una etiqueta normal, ".class" o "#id".
+
+
+
+
+
+
+
+ 
 
 
 
