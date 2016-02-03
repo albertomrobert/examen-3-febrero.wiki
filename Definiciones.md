@@ -39,6 +39,20 @@ Es el que accede al servidor para buscar el contenido, este puede estar restring
 
 
 
+# CMS
+Content management system, es un gestor de contenido web dinámico que funciona mediante módulos. A diferencia de realizar una página web mediante código, estos generalmente no suelen necesitarlo, al menos, los mas sencillos. También los hay que requieren de conocimientos de Html, Css, Javascript o Php. Pueden ser basados en LAMP o MAIN. Estos sistemas estan realizados por programadores, que preparan el paquete ya hecho para que el usuario se encargue de aplicar modulos y estilos, así como permite añadir noticias y demás contenido, que de normal, requeriría de un programador con conocimientos de base de datos MySQL (servidor). Los cambios se realizan generalmente desde una página de super-user, donde se controla todo el entorno.
+
+
+
+
+# Servidor y cliente
+
+### Servidor
+Se enc
+
+
+
+
 
 
 
