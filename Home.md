@@ -29,6 +29,19 @@ Con este se pueden crear calculadoras, juegos, y demás. A diferencia del Java, 
 
 
 
+## Servidor y cliente
+
+### Servidor
+Se encarga del mando de una red, es donde se guarda la información y los documentos, este debe permanecer conectado en todo momento para que el cliente pueda acceder a el, sería el "armario" donde se guarda todo. Consideramos un servidor los FTP, Web, Nubes...
+
+### Cliente
+Es el que accede al servidor para buscar el contenido, este puede estar restringido a ciertos directorios según el servidor lo requiera o permita.
+
+[Ejemplo de un sistema cliente-servidor](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/2000px-Client-server-model.svg.png)
+
+
+
+
 
 
 
