@@ -45,13 +45,29 @@ Content management system, es un gestor de contenido web dinámico que funciona 
 
 
 
-# Servidor y cliente
-
-### Servidor
-Se enc
+# Sublime text
+Es un editor de texto que trabaja con diversos lenguajes de programación, se caracteriza por ser ligero y versatil, admitir diversos mods y utilizades como EMMET, gracias a la extensión Package Control. Es el mas popular para los programadores de todo el mundo. Otros conocidos son el Notepad+, el Atom, el Dreamweaver(este es muy pesado), Visual estudio code, etc.
 
 
 
+
+# Terminales, uso y tipos
+Se le define como el nombre de consola, es un dispositivo que maneja el Hardware mostrando datos en tiempo real y que permite realizar diversos cambios en un sistema operativo, instalar, borrar, cambiar, comprobar directorios... en windows se conoce como CMD (el clásico MS-DOS). Pueden ser de texto o gráficos. Tambien hay otros como GIT, VIM o PowerShell.
+
+Los comandos suelen ir precedidos del símbolo $. Estos son la base de S.O como Linux para realizar acciones.
+
+
+
+
+
+# Github
+Es una comunidad hecha por y para programadores de cualquier lenguaje informático, en el que se comparte todo tipo de conocimientos. En esta página podemos crearnos un user, donde añadiremos contenido público o privado a base de repositorios (como una wiki) editables. Es un portal ideal para aprender. Se compone de 2 partes basicas, la web, y el programa (una nube donde almacenar cosas). Otras webs parecidas son Bitbucket o GitLab.
+
+
+
+
+# Terminales, uso y tipos
+Se le
 
 
 
