@@ -22,7 +22,9 @@ Como vemos se emplean { } para abrir y cerrar las propiedades de una una etiquet
 
 ## JS
 
-Lenguaje Javascript, llamado así por ciertas similitudes en la sintaxis con Java, es otro lenguaje de programación empleado para realizar efectos y llamadas a un documento HTML, por ejemplo, el uso de formularios, botones, e incluso, entornos de tipo gráfico con movimientos. Es como un mini-programa, adherido a la web que le da nuevas capacidades.
+Lenguaje Javascript, llamado así por ciertas similitudes en la sintaxis con Java, es otro lenguaje de programación empleado para realizar efectos y llamadas a un documento HTML, por ejemplo, el uso de formularios, botones, e incluso, entornos de tipo gráfico con movimientos. Es como un mini-programa, adherido a la web que le da nuevas capacidades, gracias a las variables y a las funciones.
+
+Con este se pueden crear calculadoras, juegos, y demás. A diferencia del Java, este es de código abierto y no pertenece a ninguna marca comercial. Se adhiere al documento HTML con la etiqueta < Script > ya sea interno o en un .JS externo.
 
 
 
