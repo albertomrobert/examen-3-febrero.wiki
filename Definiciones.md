@@ -61,19 +61,32 @@ Los comandos suelen ir precedidos del símbolo $. Estos son la base de S.O como 
 
 
 # Github
-Es una comunidad hecha por y para programadores de cualquier lenguaje informático, en el que se comparte todo tipo de conocimientos. En esta página podemos crearnos un user, donde añadiremos contenido público o privado a base de repositorios (como una wiki) editables. Es un portal ideal para aprender. Se compone de 2 partes basicas, la web, y el programa (una nube donde almacenar cosas). Otras webs parecidas son Bitbucket o GitLab.
+Es una comunidad hecha por y para programadores de cualquier lenguaje informático, en el que se comparte todo tipo de conocimientos. En esta página podemos crearnos un user, donde añadiremos contenido público o privado a base de repositorios (como una wiki) editables. Es un portal ideal para aprender. Se compone de 2 partes básicas, la web, y el programa (una nube donde almacenar cosas). Otras webs parecidas son Bitbucket o GitLab.
 
 
 
 
-# Terminales, uso y tipos
-Se le
+# Formularios y plantillas
+Los formularios se emplean para que el usuario que visite nuestra web rellene informacion suya, o realice encuestas, para diversos usos, en el puede incluirse todo tipo de información de registro. Las plantillas se emplean como recurso estándar que puede personalizar o evitar trabajo a la hora de componer una web, a nivel de diseño y/o contenido.
+
+
+
+
+# Framework
+Los framework pueden ser de CSS o Javascript. Su utilidad es aportar una librería con aplicaciones que de normal, serían dificiles de aplicar y realizar. Gracias a un framework se puede añadir columnas, estilos, formas, y un sinfín de utilidades más. Hacen nuestros documentos mas atractivos y completos a la par que nos ahorran mucho trabajo.
+
+Los mas comunes son Bootstrap, Foundation, SemanticUI, Squeleton, Material Design de Google...
+
+Cada uno tiene sus propias clases e identidades, que emplearemos según el caso y van al gusto de cada programador.
+
+
+# Bitnami
+Los formul
 
 
 
 
  
-
 
 
 
